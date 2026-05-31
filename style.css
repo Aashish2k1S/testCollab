@@ -1,0 +1,149 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: white;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+    background: #000;
+}
+
+body {
+    position: relative;
+}
+
+.box {
+    height: 80vh;
+    width: 50vw;
+    border: 2px solid white;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+main {
+    /* background-color: crimson; */
+    background-image: url('./c9787609e8e8265d326badd0f8c2fabe.jpg');
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+
+
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    height: 80%;
+    width: 80%;
+
+
+
+    /* CIRCLE */
+    /* clip-path: circle(radius at cx cy); */
+    /* clip-path: circle(3rem); */
+    /* clip-path: circle(); */
+    /* clip-path: circle(3rem at top); */
+    /* clip-path: circle(3rem at top right); */
+
+
+    /* ELLIPSE */
+    /* clip-path: ellipse(rx ry at cx cy); */
+    /* clip-path: ellipse(100% 10rem); */
+    /* clip-path: ellipse(100% 10rem at top); */
+    /* clip-path: ellipse(10rem 5rem at top); */
+    /* clip-path: ellipse(10rem 5rem at 100% 100%); */
+
+
+    /* INSET */
+    /* clip-path: inset(
+        top right bottom left 
+        [round] border-radius
+    ); */
+    /* clip-path: inset(
+        top right bottom left 
+        [round]
+        (border-radius:)
+            top-left 
+            top-right 
+            bottom-right 
+            bottom-left
+    ); */
+    /* clip-path: inset(
+        top right bottom left 
+        [round] 
+        border-radius:
+        top-left&bottom-right 
+        top-right&bottom-left
+    ); */
+    /* clip-path: inset(10px 10px 10px 10px round 100px 0); */
+    /* clip-path: inset(10px 10px 10px 10px round 50px 0 100px 0); */
+
+
+    /* POLYGON */
+    /* clip-path: polygon(x1 y1, x2 y2, ..., xn yn); */
+    /* clip-path: 0 0, 100% 0, 100% 100%, 0 100%; */
+    /* clip-path: polygon(
+        0 30%
+        , 100% 10%
+        , 100% calc(100% - 30%)
+        , 0 100% 
+    ); */
+    /* clip-path: polygon(
+        0 30%
+        , 50% 0
+        , 100% 30%
+        , calc(100% - 25%) 100%
+        , 25% 100%
+    ); */
+
+
+    /* PATH */
+    /* clip-path: path("M  x1, y1 L / [A rx,ry x-axis-rotation, large-arc-flag, sweep-flag] x2, y2 .......  Z")  */
+    /*
+    M - denotes co-ord starts from here 
+    Z - connectes the end co-ord with the starting point
+
+    L/[A rx,ry x-axis-rotation, large-arc-flag, sweep-flag] - 
+    is the connector between 2 points 
+
+    L - connects just as line 
+    A rx,ry x-axis-rotation, large-arc-flag, sweep-flag 
+    as arc connector
+
+    Here, in "A" also contains several param like 
+
+    rx, ry - x & y radius of ellipse 
+
+    x-axis-rotation, large-arc-flag - which usually set to 0 
+    
+    sweep-flag - in denotes the arc will be outward or inward, ie concave/convex. So, it denotes as 0/1
+    */
+    /* 400 x 600 */
+    /* clip-path: path("M 0,30% L 5%,25% L 50%,25% L 55%,20% L 55%,5% L 60%,0 L 95%,0 L 100%,5% L 100%,95% L 95%,100% L 5%,100% L 0,95% Z"); */
+
+    /* Converted from % to px based on 400x600 dimensions */
+    /* clip-path: path("M 0 180 L 20 150 L 200 150 L 220 120 L 220 30 L 240 0 L 380 0 L 400 30 L 400 570 L 380 600 L 20 600 L 0 570 Z"); */
+
+    /* clip-path: path("M 0 180 A 30 30 0 0 1 20 150 L 200 150 A 30 30 0 0 0 220 120 L 220 30 A 30 30 0 0 1 240 0 L 380 0 A 30 30 0 0 1 400 30 L 400 570 A 30 30 0 0 1 380 600 L 20 600 A 30 30 0 0 1 0 570 Z"); */
+
+    /* these will work but will not responsive so we use direct svg and put the url on the clip path */
+
+    /* this will not work as we put svg on another file and the ask css to use 
+    clip-path: url(path.svg#responsive-cyber-clip); 
+    
+    So, we have to put the svg */
+    clip-path: url(#responsive-cyber-clip); 
+    filter: drop-shadow(0px 8px 16px rgba(255, 255, 255, 1));
+}
